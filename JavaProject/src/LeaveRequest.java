@@ -1,2 +1,7 @@
-public class LeaveRequest {
+public class LeaveRequest { //휴가 신청서
+    private User applicant; // 신청자
+    private int days;       // 신청 일 수
+    private String reason;  // 사유
+    private String status;  // 처리 상태 (대기 / 승인 / 반려)
+
 }
