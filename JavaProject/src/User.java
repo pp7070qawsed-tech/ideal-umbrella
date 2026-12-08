@@ -27,5 +27,15 @@ public class User {
         return workDays;
     }
 
-    
+    public boolean hasEnoughPTO(int days){
+        return PTO_Days >= days;
+    }
+
+    public void usePTO(int days){
+        PTO_Days = PTO_Days - days;
+    }
+
+    public void test(){
+        System.out.println(PTO_Days);
+    }
 }
