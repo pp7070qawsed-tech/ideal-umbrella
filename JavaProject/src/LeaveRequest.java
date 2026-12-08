@@ -11,4 +11,23 @@ public class LeaveRequest { //휴가 신청서
         status = "대기";
     }
 
+    public User getApplicant(){
+        return applicant;
+    }
+
+    public int getDays(){
+        return days;
+    }
+
+    public String getReason(){
+        return reason;
+    }
+
+    public String getStatus(){
+        return status;
+    }
+
+    public void setStatus(String status){
+        this.status = status;
+    }
 }
